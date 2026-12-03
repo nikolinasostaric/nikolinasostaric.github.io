@@ -1,3 +1,19 @@
+- firstname: Sophie   
+  lastname: Demicolli
+  img: assets/img/Sophie.jpg
+  description: Simulating properties of elastin-like polypeptides
+  position: bsc
+  webpage: 
+  current: true
+
+- firstname: Claudia  
+  lastname: Orive Castro
+  img: 
+  description: Predicting compatibility of network-dependent enzymes
+  position: intern
+  webpage: 
+  current: true
+
 - firstname: Kasia  
   lastname: Baran
   img: 
